@@ -1,7 +1,6 @@
-$PluginProjectName = "examplepluginprojectname"
-$plaginBuildName = $PluginProjectName.Replace(".", "")
+$assemblyName = "buildnameexample"
 $pluginguidIdExample = "pluginguididexample".ToUpper()
-$sourceFile = "SolutionDeclarationsRoot/PluginAssemblies/${plaginBuildName}-${pluginguidIdExample}/${plaginBuildName}.dll.data.xml"
+$sourceFile = "SolutionDeclarationsRoot/PluginAssemblies/${assemblyName}-${pluginguidIdExample}/${assemblyName}.dll.data.xml"
 $destinationFile = ".template.temp/{pluginstepexampleid}.xml"
 
 [xml]$sourceXml = Get-Content $sourceFile

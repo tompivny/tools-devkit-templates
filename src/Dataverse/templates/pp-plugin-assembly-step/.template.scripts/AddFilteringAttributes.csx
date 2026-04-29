@@ -7,8 +7,7 @@ using System.Text.RegularExpressions;
 
 var json = "jsonarraystringwhithentitiesList";
 string xmlPath = ".template.temp/{pluginstepexampleid}.xml";
-string PluginProjectName = "examplepluginprojectname"; 
-string cleanPluginProjectName = PluginProjectName.Replace(".", ""); 
+string PluginProjectName = "examplepluginprojectname";
 
 string cleanedString = json
     .Trim('{', '}')                    
@@ -34,7 +33,4 @@ if (filteringNode != null)
 }
 
 doc.Save(xmlPath);
-string xmlContent = File.ReadAllText(xmlPath);
-xmlContent = xmlContent.Replace("buildnameexample", cleanPluginProjectName);
-File.WriteAllText(xmlPath, xmlContent);
 

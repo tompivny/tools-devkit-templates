@@ -36,6 +36,12 @@
       "replaces": "examplepluginname",
       "description": "Name of the plugin class that will be executed"
     },
+    "AssemblyName": {
+      "type": "parameter",
+      "datatype": "text",
+      "replaces": "buildnameexample",
+      "description": "The compiled assembly name (DLL name without extension). Usually the project name with dots removed. If the .csproj has a custom <AssemblyName>, provide it here."
+    },
     "PluginStepId": {
       "type": "generated",
       "generator": "guid",
